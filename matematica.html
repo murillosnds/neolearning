@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1CB0F6">
+<title>Neo — Trilha de Matemática</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E➕%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/matematica.css">
+</head>
+<body>
+
+<div id="bg" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="dots"></div><div id="syms"></div>
+</div>
+
+<div id="app">
+  <aside id="side">
+    <div class="logo" id="logoBox"></div>
+    <nav id="sideNav"></nav>
+  </aside>
+  <div id="main">
+    <header id="top">
+      <div class="chips">
+        <button class="chip" id="chipStreak" data-chip="streak" title="Sequência de dias">🔥 <b id="statStreak">0</b></button>
+        <button class="chip" id="chipGems" data-chip="gems" title="Gemas">💎 <b id="statGems">0</b></button>
+        <button class="chip" id="chipHearts" data-chip="hearts" title="Corações">❤️ <b id="statHearts">5</b></button>
+        <button class="chip" id="chipXP" data-chip="xp" title="XP total">⚡ <b id="statXP">0</b></button>
+        <span class="chip boost" id="boostChip" hidden>⚡x2</span>
+      </div>
+      <button class="chip sound" id="soundBtn" aria-label="Ativar ou desativar som">🔊</button>
+    </header>
+    <div id="views">
+      <section id="view-path" class="view"></section>
+      <section id="view-missions" class="view" hidden></section>
+      <section id="view-shop" class="view" hidden></section>
+      <section id="view-profile" class="view" hidden></section>
+    </div>
+  </div>
+  <aside id="rail"></aside>
+</div>
+<nav id="bnav"></nav>
+
+<div id="lesson" hidden>
+  <div class="l-top">
+    <button id="lessonExit" aria-label="Sair da lição"></button>
+    <div class="l-track"><div id="lessonFill"></div></div>
+    <span id="lessonCombo" hidden></span>
+    <span id="lessonHearts"></span>
+    <button id="lessonSound" aria-label="Som">🔊</button>
+  </div>
+  <div class="l-mid"><div id="qArea"></div></div>
+  <div class="l-foot" id="footArea"></div>
+</div>
+
+<div id="modalRoot" hidden></div>
+<div id="toastRoot"></div>
+<canvas id="fxCanvas"></canvas>
+
+<script src="js/matematica/utils.js"></script>
+<script src="js/matematica/icons.js"></script>
+<script src="js/matematica/mascot-and-props.js"></script>
+<script src="js/matematica/math-figures.js"></script>
+<script src="js/matematica/helpers.js"></script>
+<script src="js/matematica/addition.js"></script>
+<script src="js/matematica/subtraction.js"></script>
+<script src="js/matematica/multiplication.js"></script>
+<script src="js/matematica/division.js"></script>
+<script src="js/matematica/sequences.js"></script>
+<script src="js/matematica/comparison.js"></script>
+<script src="js/matematica/fractions.js"></script>
+<script src="js/matematica/geometry.js"></script>
+<script src="js/matematica/measures.js"></script>
+<script src="js/matematica/final-challenge.js"></script>
+<script src="js/matematica/units.js"></script>
+<script src="js/matematica/gamification.js"></script>
+<script src="js/matematica/state.js"></script>
+<script src="js/matematica/audio.js"></script>
+<script src="js/matematica/fx.js"></script>
+<script src="js/matematica/overlays.js"></script>
+<script src="js/matematica/chrome.js"></script>
+<script src="js/matematica/path.js"></script>
+<script src="js/matematica/pages.js"></script>
+<script src="js/matematica/session.js"></script>
+<script src="js/matematica/answers.js"></script>
+<script src="js/matematica/finish.js"></script>
+<script src="js/matematica/modals.js"></script>
+<script src="js/matematica/actions.js"></script>
+<script src="js/matematica/events.js"></script>
+<script src="js/matematica/main.js"></script>
+<script src="js/matematica/tts.js"></script>
+</body>
+</html>
