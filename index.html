@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Escolha a Matéria — Neo</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📏</text></svg>">
+<link rel="stylesheet" href="css/menu de todas.css">
+</head>
+<body class="view-menu">
+  <main id="menu">
+  <div class="left">
+    <a href="https://forms.gle/YWa6DjV994iTvgPHA" target="_blank"><img src="assets/forms.png" alt="Pesquisa de impacto e qualidade" style="height: 300px; width: 300px; margin-right: 7%;"></a>
+    <img src="assets/nelson-com-regua-sem-fundo.png" alt="Professor bravo segurando uma régua"
+         onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent(fallbackProf())">
+    <div class="caption">O professor Nelson está esperando. Escolha logo.</div>
+  </div>
+
+  <div class="right">
+    <h1>Escolha a matéria</h1>
+    <p class="sub">Uma trilha por vez. Sem desculpas.</p>
+
+    <a href="matematica.html" style="text-decoration: none;">
+      <button class="subject" data-sub="math" style="--c:var(--blue);--cd:var(--blue-d);">
+        <span class="ico">π</span>
+        <span class="txt"><span class="name" style="text-decoration: none; color: #f1f7fb;">Matemática</span><span class="app" style="display:block;"></span></span>
+        <span class="go">›</span>
+      </button>
+    </a>
+
+    <a href="quimica.html" style="text-decoration: none;">
+      <button class="subject" data-sub="chem" style="--c:var(--ciano);--cd:var(--ciano-d)">
+        <span class="ico">⚗</span>
+        <span class="txt"><span class="name" style="text-decoration: none; color: #f1f7fb;">Química</span><span class="app" style="display:block"></span></span>
+        <span class="go">›</span>
+      </button>
+    </a>
+
+    <a href="fisica.html" style="text-decoration: none;">
+      <button class="subject" data-sub="phys" style="--c:var(--prim);--cd:var(--prim-d)">
+        <span class="ico">⚛</span>
+        <span class="txt"><span class="name" style="text-decoration: none; color: #f1f7fb;">Física</span><span class="app" style="display:block"></span></span>
+        <span class="go">›</span>
+      </button>
+    </a>
+  </div>
+</main>
+
+<section id="trail">
+  <div id="trailHead">
+    <button id="backBtn" title="Menu inicial" aria-label="Voltar ao menu">‹</button>
+    <div id="trailTitle"></div>
+    <button id="plusBtn" title="Trocar matéria" aria-label="Trocar matéria"><span class="p">+</span></button>
+  </div>
+  <div id="trailBody"></div>
+</section>
+
+<div id="switchPop" role="menu">
+  <h3>Trocar matéria</h3>
+  <button class="popItem" data-sub="math" style="--c:var(--green);--cd:var(--green-d)"><span class="dot">π</span>Matemática<span class="cur" data-cur="math"></span></button>
+  <button class="popItem" data-sub="chem" style="--c:var(--blue);--cd:var(--blue-d)"><span class="dot">⚗</span>Química<span class="cur" data-cur="chem"></span></button>
+  <button class="popItem" data-sub="phys" style="--c:var(--orange);--cd:var(--orange-d)"><span class="dot">⚛</span>Física<span class="cur" data-cur="phys"></span></button>
+  <button class="popItem home" id="popHome">🏠 Menu inicial</button>
+</div>
+
+<div id="toast"></div>
+
+</body>
+</html>
